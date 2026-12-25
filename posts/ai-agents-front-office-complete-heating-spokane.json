@@ -1,0 +1,117 @@
+{
+  "slug": "ai-agents-front-office-complete-heating-spokane",
+  "title": "How AI agents could run the front office at Complete Heating in Spokane",
+  "description": "Four AI agents that could answer, book, follow up and fill the maintenance calendar at Complete Heating & Sheet Metal, a family HVAC shop in Spokane.",
+  "date": "2026-12-25",
+  "kind": "business-teardown",
+  "tags": [
+    "HVAC",
+    "AI agents",
+    "Spokane",
+    "Maintenance agreements",
+    "Field service"
+  ],
+  "business": {
+    "name": "Complete Heating & Sheet Metal",
+    "type": "HVAC contractor",
+    "city": "Spokane",
+    "state": "WA",
+    "url": "https://www.completeheatingspokane.com/"
+  },
+  "summary": [
+    "Four connected AI agents could run most of the front office at Complete Heating & Sheet Metal, a family-owned HVAC shop in Spokane since 1994.",
+    "One reads every web form and answers overflow calls, one drafts the daily schedule, one follows up on written proposals, and one books maintenance visits and tracks Carrier's 90-day warranty window.",
+    "People keep every price, safety call and diagnosis.",
+    "I estimate about $3,750 to $5,250 to set up and $850 to $900 a month."
+  ],
+  "content": "Complete Heating & Sheet Metal has been putting in furnaces, heat pumps and custom ductwork in Spokane since the spring of 1994. Dan and Leasa Glover started it, and their daughter Sarah now helps run the day to day. It's a Carrier Factory Authorized Dealer, and Carrier's dealer page says the shop won Carrier's President's Award within the past three years.\n\nTheir company page says nobody there earns a commission on product sales from national distributors, so they can recommend what fits the job and the budget. I liked that line.\n\nI picked it because its website shows clearly how a family HVAC shop runs its front office. From the outside, a person turns every form and phone call into a booked visit, and I think AI agents could carry most of that sorting and booking.\n\n## How a request reaches the shop today\n\nCustomers either call or fill in one of five forms, built with Gravity Forms on the WordPress site.\n\nThe service request asks for the equipment, with more than a dozen choices from heat pumps to radiant floors to whole-house generators. It asks for the job type (install, maintenance, repair or replacement), a preferred weekday, and a morning, midday or afternoon window. The estimate form asks the same, plus details about the current system.\n\nThere's also a contact form, plus a referral form that asks \"Do they need a call from us?\" about the friend you sent their way. The fifth is a warranty form for new homeowners that asks for the home builder and the closing date.\n\nThe office is open 7:30 to 4:30, closed for lunch from noon to 1. The service area covers 15 towns, from Cheney and Medical Lake in Washington to Coeur d'Alene, Post Falls, Hayden and Rathdrum in Idaho.\n\nThen there's the repeat work. The Maintenance Agreement Program promises annual maintenance, 10% off parts and labor, and priority emergency service, with spring and fall inspections. The generator page tells plan members \"we will even call you when you're due for a check-up\" as part of the deal. The warranty form sells a labor warranty extension with a spring and a fall visit, $254 for one year or $647.70 for three, with restrictions the form says to call about.\n\nSo the shop already collects clean details and has a reason to call members twice a year. Each of those steps needs someone to read, call and book, and that's what I'd automate.\n\n## The work every HVAC shop carries\n\nMost of this comes with the trade, whatever the shop.\n\nHVAC techs \"may be on call for emergencies and sometimes work overtime or irregular schedules during peak heating and cooling seasons,\" according to the Bureau of Labor Statistics. It projects 11% job growth from 2025 to 2035, much faster than average, with about 40,600 openings a year. That's a lot of seats to fill, and Complete Heating's homepage says it trains people from trainee to journeyman.\n\nFurnaces also don't wait for office hours. A no-heat request sent at 6 pm in January is a very different job from a tune-up request sent the same minute. In an inbox they look the same until someone reads them.\n\n\"Contractors get busy once summer and winter come, so it's best to check the cooling system in the spring and the heating system in the fall,\" says ENERGY STAR. For a shop with a maintenance program, that's good news, because tune-ups belong in the quiet months. But somebody has to call every member and book them, and that's easy to push back when the phones get busy.\n\nThen there's warranty paperwork. Carrier's warranty page says you must register eligible equipment within 90 days of installation. Miss it and \"the standard 5-year parts warranty applies with no labor coverage.\" The Complete Heating homepage already reminds customers to register so their parts warranty goes from 5 to 10 years. That reminder helps, and a clock on every install would catch the people who forget.\n\n## The four agents I'd build\n\nI'd build four connected parts that share one job record, so nothing gets typed twice.\n\nI'd skip a chat bubble on the homepage. The forms already ask better questions than most chatbots would. I'd also leave the job application form alone, because hiring a trainee is a conversation.\n\n### 1. The intake agent\n\nThis one reads every form the moment it's sent. Gravity Forms has a Webhooks Add-On that passes each entry to another system when the form is submitted, so nobody forwards emails by hand.\n\nFor each request it works out four things. What's the equipment and the job type? How urgent is it, going by the words used and the weather? Is the address inside the 15-town service area? And is this person already a maintenance member, who was promised priority emergency service?\n\nThen it writes a clean job card into whatever the office schedules in, whether that's field service software like ServiceTitan, Housecall Pro or Jobber, or a shared calendar. I'd connect to what they use rather than move them. The customer gets a text and an email within a minute saying the request is in and when to expect a call.\n\nI'd also put an AI voice line on overflow calls, the lunch hour and after 4:30. It asks for the same details the form does, so a phone job card looks exactly like a web one.\n\n### 2. The dispatch helper\n\nEvery afternoon it drafts tomorrow's board. It groups visits by area, so nobody drives from Spokane to Rathdrum and back twice in a day. It keeps the morning, midday or afternoon window the customer picked. It matches the job to the skill, since a boiler or radiant floor call isn't a filter change. No-heat calls from members go to the top.\n\nIt only suggests. Whoever runs the schedule approves the board, and then the agent sends the confirmations and the \"tech is on the way\" texts.\n\n### 3. The proposal follow-up agent\n\nThe heat pump page says the shop hands customers \"a written proposal\" for installs. On the contractor tools I've built, follow-up was the work that never stopped.\n\nThis agent tracks every open proposal and drafts a follow-up on day 2, day 5 and day 10. It answers easy questions from an approved list, like what the maintenance plan covers or how warranty registration works. Anything about price, scope or equipment choice goes straight to a person.\n\nThis agent is the closest to work I've already shipped. I built the estimating and email agents behind [Estimado AI](/case-studies/estimado-ai-estimating-agent), which 4,000+ contractors use, and every estimate there still goes past the contractor before it's sent. I'd keep that rule here.\n\n### 4. The maintenance and warranty agent\n\nThis is the one I'd care most about, because it brings in work during the slow months.\n\nIt keeps the member list and books fall furnace visits in late summer and spring AC visits in late winter, before the rush. Members pick a slot from a text link, or reply and a person calls them. Thirty days before a plan year ends, it sends a renewal reminder.\n\nFor new homeowners who sent the warranty form, it follows up on the $254 and $647.70 labor warranty options. A person confirms the details before anything is sold.\n\nIt also starts a 90-day clock on every replacement install. The homeowner gets Carrier's registration link the same day and reminders at day 30 and day 60. The office gets a flag at day 75 for anyone still not registered. Carrier says new construction installs aren't part of its Consumer Choice program, so for new homes the agent only tracks what the office tells it to.\n\nOn top of all four sits a one screen owner dashboard with this week's requests, reply times, bookings, open proposals, members due and warranty clocks.\n\n## Where a person stays in charge\n\nAI agents are good at sorting and drafting and bad at knowing what they don't know, so I'd write the limits in before anything goes live.\n\nThe agents never quote a price, a discount or a refund. They can repeat a price the shop has published, and a person confirms it.\n\nAnything that sounds like a gas smell or a carbon monoxide alarm gets one fixed answer. Get outside first, then call 911, which is the Consumer Product Safety Commission's advice for suspected carbon monoxide poisoning. The on-call person gets paged at the same time, and the agent never troubleshoots it.\n\nFor the first few weeks, every message sent in the shop's name beyond \"we got your request\" waits for a person to approve it. Once the drafts are boringly right, the routine ones can go out on their own.\n\nWhen it's unsure, it doesn't guess. An address it can't place, a request it can't sort or an upset customer gets marked \"needs a person\" and goes to the top of the list.\n\nThe diagnosis stays with the techs. Nobody should want a language model deciding whether a heat exchanger is cracked.\n\n## A six week rollout\n\nI'd turn it on one piece at a time.\n\n| Week | What goes live | Who checks it |\n|---|---|---|\n| 1 | Forms connected. The intake agent writes job cards but sends nothing | The office compares the cards to its own notes |\n| 2 | Instant \"we got it\" texts and emails, safety and service area rules tested | The office spot checks every message |\n| 3 | Overflow voice line for lunch and after 4:30 | The owner listens to call recordings daily |\n| 4 | Dispatch helper drafts tomorrow's board | The scheduler approves every board |\n| 5 | Proposal follow-ups drafted on day 2, 5 and 10 | The owner approves each one |\n| 6 | Member list loaded, spring tune-up booking and warranty clocks start | The office approves the first batch |\n\nIf this started in January, week 6 lands in February, right when the spring AC visits should be getting booked.\n\n## What it would cost\n\nEvery number here is my estimate for planning, not a quote.\n\nThe intake agent, the voice line, the proposal follow-ups and member booking match my HVAC \"Pro: Maintenance Machine\" plan on the [pricing page](/pricing). That's $1,250 to set up and $799 a month with 1,200 voice minutes included, then $0.25 a minute past that.\n\nThe dispatch helper, warranty clocks and dashboard would be a custom build. My AI Agent Build starts at $2,500, and I'd estimate this scope at $2,500 to $4,000.\n\nModel usage and text messages on the custom parts would add an estimated $50 to $100 a month.\n\nSo all in, I'd estimate about $3,750 to $5,250 to set up and roughly $850 to $900 a month. Whether that pays for itself depends on numbers only the owners have, like how many requests come in and how many members renew. So the first month is for measuring.\n\n## What I'd measure in the first 30 days\n\n- Minutes from form submit to first reply, before and after\n- The share of service requests that turn into a booked visit\n- Requests that came in at lunch or after 4:30, and how many got booked\n- Open proposals, their total value, and how many got a yes within 30 days\n- Members with a spring visit on the calendar by March 1\n- Replacement installs registered inside Carrier's 90 days\n- Job cards a person had to fix, which should drop every week\n\nIf those numbers move, keep going. If one doesn't, the dashboard shows which part to fix or switch off.\n\nIf you run an HVAC shop and want to try this, start by counting. For one week, write down every request, when it came in and how long it took to answer. That list tells you which of these four parts to build first. My [HVAC page](/industries/hvac) lays out the plans and what each one includes.\n",
+  "faqs": [
+    {
+      "q": "Can an AI agent book HVAC service calls?",
+      "a": "Yes, if it writes into the same schedule the office already uses and a person approves the board. The agent reads the request, checks the service area and urgency, and suggests a slot. It shouldn't diagnose equipment or quote prices."
+    },
+    {
+      "q": "What should an AI receptionist do if a caller smells gas?",
+      "a": "It should never troubleshoot it. I'd script one answer: get outside first and call 911, while the on-call person gets paged at the same time. That matches the CPSC's advice for suspected carbon monoxide poisoning."
+    },
+    {
+      "q": "How long do you have to register a Carrier HVAC system?",
+      "a": "Carrier's warranty page says you must register eligible equipment within 90 days of installation. If you register later, the standard 5-year parts warranty applies with no labor coverage."
+    },
+    {
+      "q": "How much does an AI agent system for an HVAC company cost?",
+      "a": "For the four part system in this post, my estimate is about $3,750 to $5,250 to set up and $850 to $900 a month. The real number depends on call volume and the tools the shop already uses."
+    },
+    {
+      "q": "Will AI agents replace the HVAC office staff?",
+      "a": "Not in this plan. The agents sort, draft and remind, and a person approves the schedule, every price and anything sent in the shop's name for the first weeks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Complete Heating & Sheet Metal, home page",
+      "url": "https://www.completeheatingspokane.com/"
+    },
+    {
+      "title": "Complete Heating & Sheet Metal, company history",
+      "url": "https://www.completeheatingspokane.com/company/"
+    },
+    {
+      "title": "Complete Heating & Sheet Metal, Maintenance Agreement Program",
+      "url": "https://www.completeheatingspokane.com/maintenance-agreement-program/"
+    },
+    {
+      "title": "Complete Heating & Sheet Metal, Request Service form",
+      "url": "https://www.completeheatingspokane.com/request-service/"
+    },
+    {
+      "title": "Complete Heating & Sheet Metal, Request Estimate form",
+      "url": "https://www.completeheatingspokane.com/request-estimate/"
+    },
+    {
+      "title": "Complete Heating & Sheet Metal, warranty registration form",
+      "url": "https://www.completeheatingspokane.com/warranty-form/"
+    },
+    {
+      "title": "Complete Heating & Sheet Metal, referral form",
+      "url": "https://www.completeheatingspokane.com/referral/"
+    },
+    {
+      "title": "Complete Heating & Sheet Metal, heat pumps",
+      "url": "https://www.completeheatingspokane.com/residential/heat-pumps/"
+    },
+    {
+      "title": "Complete Heating & Sheet Metal, whole-house generators",
+      "url": "https://www.completeheatingspokane.com/residential/whole-house-generators/"
+    },
+    {
+      "title": "Complete Heating & Sheet Metal, service area",
+      "url": "https://www.completeheatingspokane.com/service-area/"
+    },
+    {
+      "title": "Carrier dealer listing: Complete Heating & Sheet Metal Inc., Spokane",
+      "url": "https://www.carrier.com/us/en/residential/dealers/wa/spokane/3604-e-trent-ave-101501-loc"
+    },
+    {
+      "title": "Carrier warranty registration and information",
+      "url": "https://www.carrier.com/residential/en/us/homeowner-resources/warranty/"
+    },
+    {
+      "title": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook: HVAC mechanics and installers",
+      "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/heating-air-conditioning-and-refrigeration-mechanics-and-installers.htm"
+    },
+    {
+      "title": "ENERGY STAR, heating and cooling maintenance checklist",
+      "url": "https://www.energystar.gov/saveathome/heating-cooling/maintenance-checklist"
+    },
+    {
+      "title": "Gravity Forms docs, triggering webhooks on form submissions",
+      "url": "https://docs.gravityforms.com/triggering-webhooks-form-submissions/"
+    },
+    {
+      "title": "U.S. Consumer Product Safety Commission, Carbon Monoxide Information Center",
+      "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center"
+    }
+  ],
+  "readingTime": 9
+}

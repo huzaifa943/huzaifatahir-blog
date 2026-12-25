@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "slug": "ai-agents-front-office-complete-heating-spokane",
+    "title": "How AI agents could run the front office at Complete Heating in Spokane",
+    "description": "Four AI agents that could answer, book, follow up and fill the maintenance calendar at Complete Heating & Sheet Metal, a family HVAC shop in Spokane.",
+    "date": "2026-12-25",
+    "kind": "business-teardown",
+    "tags": [
+      "HVAC",
+      "AI agents",
+      "Spokane",
+      "Maintenance agreements",
+      "Field service"
+    ],
+    "business": {
+      "name": "Complete Heating & Sheet Metal",
+      "type": "HVAC contractor",
+      "city": "Spokane",
+      "state": "WA",
+      "url": "https://www.completeheatingspokane.com/"
+    },
+    "readingTime": 9
+  }
+]
